@@ -9,3 +9,7 @@ IRC is very useful for this purpose because the protocol is very simple. It is a
 [RFC 2812](https://tools.ietf.org/html/rfc2812) describes the protocol. However, IRC has evolved organically over the decades and so the RFC really only describes how most IRC servers *should* behave. But, the RFC is a good starting point.
 
 ## Basic Design Ideas
+
+### The Server
+
+### The UI
