@@ -13,9 +13,9 @@ IRC is very useful for this purpose because the protocol is very simple. It is a
 ### Networking
 
 I am planning on designing IRC server communication with the [Actor model](http://en.wikipedia.org/wiki/Actor_model). Each IRC server and each IRC channel will be modeled as actors, sending
-and receiving messages.
+and receiving high-level messages, to model the user experience of chatting on IRC.
 
-I intend to roll my own Actor model even though there are Actor libraries available on hackage. This is an education experience, and I want to learn the concurrency mechanisms in Haskell. The building blocks I am looking at are [forkIO](http://hackage.haskell.org/package/base-4.7.0.1/docs/Control-Concurrent.html#v:forkIO) to "spark" off a computation into a separate thread and [channels](http://hackage.haskell.org/package/base-4.7.0.1/docs/Control-Concurrent-Chan.html) to manage communication between threads.
+I intend to roll my own Actor model even though there are Actor libraries available on hackage. This is an education experience, and I want to learn the nuts and bolts of the concurrency in Haskell. The building blocks I am looking at are [forkIO](http://hackage.haskell.org/package/base-4.7.0.1/docs/Control-Concurrent.html#v:forkIO) to "spark" off a computation into a separate thread and [channels](http://hackage.haskell.org/package/base-4.7.0.1/docs/Control-Concurrent-Chan.html) to manage communication between threads.
 
 ### UI
 
