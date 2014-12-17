@@ -10,6 +10,15 @@ IRC is very useful for this purpose because the protocol is very simple. It is a
 
 ## Basic Design Ideas
 
-### The Server
+### Networking
 
-### The UI
+I am planning on designing IRC server communication with the [Actor model](http://en.wikipedia.org/wiki/Actor_model). Each IRC server and each IRC channel will be modeled as actors, sending
+and receiving messages.
+
+I intend to roll my own Actor model even though there are Actor libraries available on hackage. This is an education experience, and I want to learn the concurrency mechanisms in Haskell. The building blocks I am looking at are [forkIO](http://hackage.haskell.org/package/base-4.7.0.1/docs/Control-Concurrent.html#v:forkIO) to "spark" off a computation into a separate thread and [channels](http://hackage.haskell.org/package/base-4.7.0.1/docs/Control-Concurrent-Chan.html) to manage communication between threads.
+
+### UI
+
+I am planning on using GTK, mostly because I am more familiar with it. I considered hsQML, the Haskell bindings over the Qt Quick toolkit, but I figure this project will be hard enough to do in Haskell, so sticking to familiar territory to ensure that I can finish the entire project without getting stuck in the weeds learning an new UI toolkit as well.
+
+However, I am planning on implementing the UI as a shell designed whose purpose is to create messages and send them to the Actor-based core. Once I get this working in GTK, it might be fun to write shells for other toolkits (like hsQML) or for even more fun, creating a web interface using Yesod and WebSockets. Some interesting directions for future work!
