@@ -18,3 +18,4 @@
 10. Allow user to log in with their own credentials
 11. Implement preferences
 12. Dig through mIRC tutorial for other commands to implement
+13. Error handling, such as dropped connection
