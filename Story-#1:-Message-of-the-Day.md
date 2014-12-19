@@ -1,1 +1,1 @@
-##Story #1
+##Connect to an IRC server (like DALNet) with guest account and display the message of the day in a window
