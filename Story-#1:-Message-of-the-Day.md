@@ -45,3 +45,5 @@ This makes the parsing process very clear and concise.
 It might be beneficial to encode the Message type as a data structure:
 
     data Message = Notice { sender :: Maybe String, target :: String, text :: String }
+
+![Test](images/motd.png)
