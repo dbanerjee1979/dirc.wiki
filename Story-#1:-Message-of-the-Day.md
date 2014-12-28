@@ -50,12 +50,11 @@ It might be beneficial to encode the Message type as a data structure:
 
 The Message of the Day is returned as a series of IRC replies:
 
-| 375 | RPL_MOTDSTART |
-|-----|---------------|
-| 372 | RPL_MOTD      |
-|-----|---------------|
-| 376 | RPL_ENDOFMOTD |
-|-----|---------------|
-| 422 | ERR_NOMOTD    |
+| Response | Response Code |
+|----------|---------------|
+| 375      | RPL_MOTDSTART |
+| 372      | RPL_MOTD      |
+| 376      | RPL_ENDOFMOTD |
+| 422      | ERR_NOMOTD    |
 
 ![Test](images/motd.png)
