@@ -41,11 +41,10 @@ This list of lexer tokens can be decomposed by the parser:
     ...
     parser _ = Nothing    
 This makes the parsing process very clear and concise.
-e
+
 It might be beneficial to encode the Message type as a data structure:
 
-    data MessageType = Notice ...
-
+    data Message = Notice { sender :: Maybe String, target :: String, text :: String }
 and:
 
     data Token = Message MessageType
