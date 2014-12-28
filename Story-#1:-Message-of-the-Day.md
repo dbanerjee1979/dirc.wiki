@@ -46,4 +46,16 @@ It might be beneficial to encode the Message type as a data structure:
 
     data Message = Notice { sender :: Maybe String, target :: String, text :: String }
 
+### Message Of The Day
+
+The Message of the Day is returned as a series of IRC replies:
+
+| 375 | RPL_MOTDSTART |
+|-----|---------------|
+| 372 | RPL_MOTD      |
+|-----|---------------|
+| 376 | RPL_ENDOFMOTD |
+|-----|---------------|
+| 422 | ERR_NOMOTD    |
+
 ![Test](images/motd.png)
