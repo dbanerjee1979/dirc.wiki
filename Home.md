@@ -21,4 +21,5 @@ I intend to roll my own Actor model even though there are Actor libraries availa
 
 I am planning on using GTK, mostly because I am more familiar with it. I considered hsQML, the Haskell bindings over the Qt Quick toolkit, but I figure this project will be hard enough to do in Haskell, so sticking to familiar territory to ensure that I can finish the entire project without getting stuck in the weeds learning an new UI toolkit as well.
 
-However, I am planning on implementing the UI as a shell designed whose purpose is to create messages and send them to the Actor-based core. Once I get this working in GTK, it might be fun to write shells for other toolkits (like hsQML) or for even more fun, creating a web interface using Yesod and WebSockets. Some interesting directions for future work!
+The UI will be developed as a Functional Reactive UI built using the Reactive Banana framework. The behavior
+of the UI will be abstracted from the implementation through events and behaviors. Once I get this working in GTK, it might be fun to write implementations for other toolkits (like hsQML) or for even more fun, creating a web interface using Yesod and WebSockets. Some interesting directions for future work!
