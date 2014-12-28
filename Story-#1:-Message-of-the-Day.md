@@ -46,6 +46,22 @@ It might be beneficial to encode the Message type as a data structure:
 
     data Message = Notice { sender :: Maybe String, target :: String, text :: String }
 
+### Rendering
+
+Server messages will be rendered into a GTK TextBuffer in Courier font. IRC messages make use of ASCII
+art, which will not render properly in a proportional font. A fixed-width font like Courier will ensure
+that ASCII art looks correct.
+
+NOTICE messages come in two varieties (seen so far) with differing targets. AUTH seems to be sent for
+authentication messages sent before there is a user logged in. User messages, where the target is the
+nickname, are informational messages sent to the user. The two types of messages will be distinguished
+by a lock icon for AUTH and an info icon for user messages.
+
+The Message Of The Day will be distinguished by rendering the text in blue in a yellow background.
+
+For the purposes of this story, the application will be implemented as a window consisting of a single
+TextView containing the TextBuffer.
+
 ### Message Of The Day
 
 The Message of the Day is returned as a series of IRC replies:
@@ -56,5 +72,9 @@ The Message of the Day is returned as a series of IRC replies:
 | 372      | RPL_MOTD      |
 | 376      | RPL_ENDOFMOTD |
 | 422      | ERR_NOMOTD    |
+
+### Demo
+
+The final result of implementing this story:
 
 ![Test](images/motd.png)
