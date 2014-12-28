@@ -1,3 +1,5 @@
+## Story #2. Join a channel (like #haskell) and receive messages sent in the channel and display messages in a chat window (read only)
+
 ### Character Encoding
 
 Haskell's String type is actually a synonym for [Char], and Char is a Unicode type.
