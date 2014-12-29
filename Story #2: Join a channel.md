@@ -7,3 +7,30 @@ The IRC protocol allows for messages to embed control codes which alter the form
 ASCII Code | Function
 -----------|---------
 2          | Make following text bold
+3          | Color following text \x03[Foreground] or \x03[Forground],[Background]
+29         | Italic
+31         | Underlined
+22         | Swap foreground and background
+15         | Reset formatting
+
+The color codes are:
+
+Code | Color      | Hex
+-----|------------|----
+0    | White      | 255, 255, 255
+1    | Black      | 0, 0, 0
+2    | Navy Blue  | 0, 0, 128
+3    | Green      | 0, 128, 0
+4    | Red        | 255, 0, 0
+5    | Brown      | 128, 64, 64
+6    | Purple     | 128, 0, 255
+7    | Olive      | 128, 128, 0
+8    | Yellow     | 255, 255, 0
+9    | Lime Green | 0, 255, 0
+10   | Teal       | 0, 128, 128
+11   | Aqua Light | 0, 255, 255
+12   | Royal Blue | 0, 0, 255
+13   | Hot Pink   | 255, 0, 255
+14   | Dark Gray  | 128, 128, 128
+15   | Light Gray | 192, 192, 192
+16   | White      | 255, 255, 255 
