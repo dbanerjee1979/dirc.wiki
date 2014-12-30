@@ -47,3 +47,5 @@ Original message:
     ^B^C4,1-^C9{-{^C4@^C8@^B^C11 Welcome-^C8to ^C0#mIRC_Rainbow!!^C13... The ^C11FRIENDLIEST^C9 and most ^C8C^C10O^C11L^C13O^C7R^C4F^C15U^C9L ^C4Channel ^C8on ^C0DALnet!!^B^C8@^C4@^C9}-}^C4
 
 Translated message:
+
+    [Bold, Foreground 4, Background 1, Text "-", Foreground 9, Text "{-{", Foreground 4, Text "@", Foreground 8, Text "@", Bold, Foreground 11, Text "Welcome-", Foreground 8, Text "to ", Foreground 0, Text "#mIRC_Rainbow!!", Foreground "13", Text "... The ", Foreground 11, Text "FRIENDLIEST", Foreground 9, Text " and most ", Foreground 8, Text "C", Foreground 10, Text "O", Foreground 11, Text "L", Foreground 13, Text "O", Foreground 7, Text "R", Foreground 4, Text "F", Foreground 15, Text "U", Foreground 9, Text "L ", Foreground 4, Text "Channel ", Foreground 8, Text "on ", Foreground 0, Text "DALnet!!", Bold, Foreground 8, Text "@", Foreground 4, Text "@", Foreground 9, Text "}-}", Foreground 4]
