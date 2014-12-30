@@ -44,6 +44,6 @@ To facilitate this process, the message codes will be translated into an interme
 
 Original message:
 
-    ^B^C4,1&copy;
+    ^B^C4,1-^C9{-{^C4@^C8@^B^C11 Welcome-^C8to ^C0#mIRC_Rainbow!!^C13... The ^C11FRIENDLIEST^C9 and most ^C8C^C10O^C11L^C13O^C7R^C4F^C15U^C9L ^C4Channel ^C8on ^C0DALnet!!^B^C8@^C4@^C9}-}^C4
 
 Translated message:
