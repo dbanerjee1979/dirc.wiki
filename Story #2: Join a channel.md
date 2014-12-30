@@ -38,3 +38,12 @@ Code | Color      | Hex
 14   | Dark Gray  | 128, 128, 128
 15   | Light Gray | 192, 192, 192
 16   | White      | 255, 255, 255 
+
+These message formatting codes must eventually be turned into GTK TextTag objects for rendering.
+To facilitate this process, the message codes will be translated into an intermediate data structure:
+
+Original message:
+
+    ^B^C4,1&copy;
+
+Translated message:
