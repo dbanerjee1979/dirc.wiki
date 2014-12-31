@@ -10,12 +10,12 @@ The IRC protocol allows for messages to embed control codes which alter the form
 
 ASCII Code | Function
 -----------|---------
-2          | Make following text bold
-3          | Color following text \x03[Foreground] or \x03[Forground],[Background]
-29         | Italic
-31         | Underlined
-22         | Swap foreground and background
-15         | Reset formatting
+0x0002     | Make following text bold
+0x0003     | Color following text \x03[Foreground] or \x03[Forground],[Background]
+0x001D     | Italic
+0x001F     | Underlined
+0x0016     | Swap foreground and background
+0x000F     | Reset formatting
 
 The color codes are:
 
