@@ -18,3 +18,4 @@
 10. Implement preferences
 11. Dig through mIRC tutorial for other commands to implement
 12. Error handling, such as dropped connection
+13. Persistent chat logs
